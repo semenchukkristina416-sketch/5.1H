@@ -1,0 +1,7 @@
+﻿  Account.cpp
+  main.cpp
+C:\Users\Kristina\Desktop\ооп\5.1H\Account.cpp(76,16): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+  Money.cpp
+C:\Users\Kristina\Desktop\ооп\5.1H\Money.cpp(27,21): warning C4244: инициализация: преобразование "double" в "long", возможна потеря данных
+  Создание кода...
+  5.1H.vcxproj -> C:\Users\Kristina\Desktop\ооп\5.1H\x64\Debug\5.1H.exe
